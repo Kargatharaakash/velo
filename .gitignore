@@ -36,6 +36,26 @@ yarn-error.*
 # typescript
 *.tsbuildinfo
 
-# generated native folders
-/ios
-/android
+# Native project folders (allowed for customization)
+# But strictly ignore build artifacts inside them
+android/build/
+android/app/build/
+android/.gradle/
+android/local.properties
+android/*.keystore
+android/*.jks
+
+ios/build/
+ios/Pods/
+ios/*.xcworkspace/xcuserdata/
+ios/*.xcuserdatad/
+
+# Application artifacts
+*.apk
+*.ap_
+*.dex
+*.aab
+
+# OS files
+.DS_Store
+Thumbs.db
